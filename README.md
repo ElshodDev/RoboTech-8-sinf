@@ -2,7 +2,7 @@
 
 Ushbu repozitoriy 8-sinf "Informatika va axborot texnologiyalari" fanidan **I yarim yillik 2-BSB** nazorat ishini **Bloknot (Notepad)** dasturi yordamida bajarish bo'yicha to'liq qo'llanma va tayyor kodlarni o'z ichiga oladi.
 
-**Saytning jonli ko'rinishi (Namuna):** https://elshoddev.github.io/RoboTech-8-sinf/
+**Saytning jonli ko'rinishi (Namuna):** https://elshod.me/RoboTech-8-sinf/
 
 ---
 
